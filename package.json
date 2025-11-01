@@ -46,7 +46,7 @@
     "electron-debug": "^3.2.0",
     "electron-log": "^4.4.8",
     "electron-updater": "^6.3.9",
-    "framer-motion": "^10.16.4",
+    "framer-motion": "^12.23.24",
     "highlight.js": "^11.9.0",
     "i18next": "^23.5.1",
     "i18next-browser-languagedetector": "^7.1.0",
